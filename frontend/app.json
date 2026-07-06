@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "HemoRed",
+    "slug": "hemored",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./expo-assets/icon.png",
+    "scheme": "hemored",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./expo-assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#C0392B"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.hemored.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "HemoRed necesita tu ubicación para encontrar donadores y hospitales cercanos.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "HemoRed necesita tu ubicación para notificarte alertas urgentes de donación cercanas."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./expo-assets/android-icon-foreground.png",
+        "backgroundColor": "#C0392B"
+      },
+      "package": "com.hemored.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./expo-assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "HemoRed necesita tu ubicación para encontrar donadores y hospitales cercanos."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./expo-assets/icon.png",
+          "color": "#C0392B"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
